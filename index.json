@@ -1,35 +1,74 @@
 {
   "name": "Z's Multi Tool Marketplace",
-  "updated": "2026-10-25T04:09:20.795264+00:00",
+  "updated": "2026-11-15T19:35:39.671447+00:00",
   "modules": [
     {
-      "id": "ai-chat",
-      "name": "AI Chat",
-      "category": "AI",
-      "desc": "One chat for a hosted API or a local Ollama / llama.cpp model. Agent mode can run app actions (game servers, notes, messages, stats). /build generates projects.",
-      "icon": "\ud83e\udd16",
+      "id": "adb-autoclicker",
+      "name": "ADB Autoclicker",
+      "category": "Tools",
+      "desc": "Send taps to a connected Android device over ADB without touching your mouse",
+      "icon": "\ud83d\uddb1\ufe0f",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:13.372858+00:00",
-          "sha256": "413887188b33e54b9dcfa0aa94d5706e3497f76c0437797e5000a911a412e0ad",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:31:33.792314+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "e4a82fab0e3c08848524cd761c611d2508a7f2e83ff7503982da1da4f0185f1f",
+          "signature_fingerprint": "",
+          "file": "packages/adb-autoclicker/build-1.zmod",
+          "author": "official",
+          "python_dependencies": {},
+          "bundled_python_dependencies": [],
+          "native_dependencies": {},
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-adb-autoclicker-build-1/build-1.zmod"
+        }
+      ]
+    },
+    {
+      "id": "ai-chat",
+      "name": "AI Chat",
+      "category": "AI",
+      "desc": "One chat for a hosted API or a local Ollama / llama.cpp model. Agent mode can run app actions (game servers, notes, stats). /build generates projects.",
+      "icon": "\ud83e\udd16",
+      "publisher": "official",
+      "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
+      "latest_build": 1,
+      "min_app_version": "4.0.8",
+      "releases": [
+        {
+          "build": 1,
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:31:52.159988+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "13b3e7a4df39f74ba769064cf95545170da7d51e0d6cb883ed5fc50131e868e2",
+          "signature_fingerprint": "",
           "file": "packages/ai-chat/build-1.zmod",
           "author": "official",
           "python_dependencies": {
-            "firebase-admin": "",
-            "openai": "",
-            "psutil": "",
-            "pyperclip": "",
-            "requests": ""
+            "firebase-admin": "==None",
+            "openai": "==None",
+            "psutil": "==7.2.2",
+            "pyperclip": "==1.11.0",
+            "requests": "==2.34.2"
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-ai-chat-build-1/build-1.zmod"
         }
       ]
     },
@@ -41,20 +80,27 @@
       "icon": "\ud83d\udce6",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:14.315258+00:00",
-          "sha256": "72a9f80cb7d71ef7c7d5aef06ec7663f2cedae005580ceb01264134761852072",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:32:44.145832+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "408eff32dab526358b729741fb2952cf3b4ffb668538d40eb16bf673c4b52492",
+          "signature_fingerprint": "",
           "file": "packages/app-installer/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-app-installer-build-1/build-1.zmod"
         }
       ]
     },
@@ -66,20 +112,27 @@
       "icon": "\ud83d\udccb",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:14.689308+00:00",
-          "sha256": "451e7efe40a10bc359495ad2daf8e9eb5ec7bf78c91e5b424cdf5122625445d2",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:32:45.448836+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "c44584e90fb6b6a6ac156f35997c36d591c17d042e6ba297d3029975c2302770",
+          "signature_fingerprint": "",
           "file": "packages/clipboard-manager/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-clipboard-manager-build-1/build-1.zmod"
         }
       ]
     },
@@ -91,20 +144,27 @@
       "icon": "\ud83c\udfa8",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:15.052338+00:00",
-          "sha256": "c3aed550a720af8c70666b8f045bfa8e53bdfe0f6c623aba30337b1b456480a1",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:32:46.664257+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "2f47c4df2cd670ba51e582d5ff1b2167cc2a7190b58bb480edf1eb5b7f9fd1fd",
+          "signature_fingerprint": "",
           "file": "packages/color-picker/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-color-picker-build-1/build-1.zmod"
         }
       ]
     },
@@ -116,20 +176,27 @@
       "icon": "\ud83e\uddca",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:15.425272+00:00",
-          "sha256": "583e4094994443bf0c013e202553937cea737dbf2ac3ab641dbf7b15057c265e",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:32:47.863056+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "e6ca2599d21450bcbeb0dd75cde59a029d9a8e584f3d129c0f36f7922fdafbb2",
+          "signature_fingerprint": "",
           "file": "packages/disposable-sandbox/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-disposable-sandbox-build-1/build-1.zmod"
         }
       ]
     },
@@ -141,14 +208,20 @@
       "icon": "\ud83d\udd27",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:16.990724+00:00",
-          "sha256": "809bbd5264e5fe52bf5d470dd76379a29913096a2ba3012b8c519318e95274da",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:32:50.208941+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "b9aa9969a85d9ceac3c972a3188482b36fe43ec02073bac141411c67cdaf40e3",
+          "signature_fingerprint": "",
           "file": "packages/driver-update-checker/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -156,7 +229,8 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-driver-update-checker-build-1/build-1.zmod"
         }
       ]
     },
@@ -168,20 +242,61 @@
       "icon": "\ud83e\uddec",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:17.474481+00:00",
-          "sha256": "0a02a0eb93fd2af35c44764a18896be9f1296b4420207173faaf1c756dbe66f9",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:32:51.929890+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "4522c4ac38ab2d8034ae7e3edec34d25424355d5c5dda2844d58c97cb3ead823",
+          "signature_fingerprint": "",
           "file": "packages/duplicate-file-finder/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-duplicate-file-finder-build-1/build-1.zmod"
+        }
+      ]
+    },
+    {
+      "id": "emulator",
+      "name": "Emulator",
+      "category": "Gaming",
+      "desc": "Play Game Boy through Switch, plus the other cartridge, disc, and handheld systems. You load your own ROMs.",
+      "icon": "\ud83d\udd79\ufe0f",
+      "publisher": "official",
+      "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
+      "latest_build": 1,
+      "min_app_version": "4.0.8",
+      "releases": [
+        {
+          "build": 1,
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:32:56.100242+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "2564fee9f71353dbd130f9ee12e10289d521df2921aa22b669c35cc626dbc396",
+          "signature_fingerprint": "",
+          "file": "packages/emulator/build-1.zmod",
+          "author": "official",
+          "python_dependencies": {
+            "numpy": "==None"
+          },
+          "bundled_python_dependencies": [],
+          "native_dependencies": {},
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-emulator-build-1/build-1.zmod"
         }
       ]
     },
@@ -193,20 +308,27 @@
       "icon": "\ud83e\ude7a",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:17.793290+00:00",
-          "sha256": "455e58c9f5e14c0e5f39c3602cace3fd27e1d85d67ff20dc6f256c8dcb4605f1",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:15.261234+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "c24af2a94800329788898513240d8223f95705a426fbe75b573fde326bace44f",
+          "signature_fingerprint": "",
           "file": "packages/environment-checker/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-environment-checker-build-1/build-1.zmod"
         }
       ]
     },
@@ -218,20 +340,27 @@
       "icon": "\ud83d\udd12",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:18.108182+00:00",
-          "sha256": "aad153d4ae0e35d6724d88150ecb7b376ba7f87f234d4772bdde775841eda9e1",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:16.593996+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "0525ba864d6cef353a0f88afa3b5f69f88446aae1bd4c503cbd2217179d697ae",
+          "signature_fingerprint": "",
           "file": "packages/file-encryption/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-file-encryption-build-1/build-1.zmod"
         }
       ]
     },
@@ -243,23 +372,30 @@
       "icon": "\ud83d\udcc1",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:21.770171+00:00",
-          "sha256": "f1dcde8c65ce21a5b9fa86a9c66e147a04298fd0dfc1da891237fe74cd66a682",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:19.623456+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "6786320d02a34906176a216040fba4cfb11e8f003e369519f6dfe843a57038db",
+          "signature_fingerprint": "",
           "file": "packages/file-manager/build-1.zmod",
           "author": "official",
           "python_dependencies": {
             "Pillow": "==12.3.0",
-            "mutagen": "==None"
+            "mutagen": "==1.48.1"
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-file-manager-build-1/build-1.zmod"
         }
       ]
     },
@@ -271,20 +407,27 @@
       "icon": "\ud83d\uddd1",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:22.308608+00:00",
-          "sha256": "bbc656f11370c93702f7570d73eef47cbaee48bc8c54d7b3568d0709725253e9",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:21.367665+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "de4fdd50055a99330c051e0f31e539bbe67e139742d31293cf16a4d7ecf9baae",
+          "signature_fingerprint": "",
           "file": "packages/file-shredder/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-file-shredder-build-1/build-1.zmod"
         }
       ]
     },
@@ -296,20 +439,62 @@
       "icon": "\ud83d\uddc2",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:22.637747+00:00",
-          "sha256": "77fe0c16d51dec3ff2f034dbd3d158f2a65b4b2a8e0ea14a50aecff0266e6afe",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:22.568852+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "870e81b7e6e7a7a02143289f12ab2ce3d073cceea693c7303d7e9b96f9ff512e",
+          "signature_fingerprint": "",
           "file": "packages/folder-generator/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-folder-generator-build-1/build-1.zmod"
+        }
+      ]
+    },
+    {
+      "id": "game-data",
+      "name": "Game Data",
+      "category": "Gaming",
+      "desc": "Search game databases, prices, and player stats with your own API keys. Each service only searches what that key publishes.",
+      "icon": "\ud83c\udfaf",
+      "publisher": "official",
+      "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
+      "latest_build": 1,
+      "min_app_version": "4.0.8",
+      "releases": [
+        {
+          "build": 1,
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:27.525615+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "8858839b79e524fbd5149f19fbe210cfd550d4de3fa49341a605f7f66b6ae131",
+          "signature_fingerprint": "",
+          "file": "packages/game-data/build-1.zmod",
+          "author": "official",
+          "python_dependencies": {
+            "cryptography": "==49.0.0",
+            "requests": "==2.34.2"
+          },
+          "bundled_python_dependencies": [],
+          "native_dependencies": {},
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-game-data-build-1/build-1.zmod"
         }
       ]
     },
@@ -321,22 +506,29 @@
       "icon": "\ud83c\udfae",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:25.362262+00:00",
-          "sha256": "f7e2b705adfbb0ed67b150c392e1f5d2193a8a4d74e962577af5b839366e401b",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:30.332588+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "9e43b591da9b2d43450e63cd36a5175d44954e1d98651e57ecefd20a5575821e",
+          "signature_fingerprint": "",
           "file": "packages/game-server-manager/build-1.zmod",
           "author": "official",
           "python_dependencies": {
-            "requests": ""
+            "requests": "==2.34.2"
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-game-server-manager-build-1/build-1.zmod"
         }
       ]
     },
@@ -348,23 +540,30 @@
       "icon": "\ud83d\udd79\ufe0f",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:27.365892+00:00",
-          "sha256": "21d4f90799912ca6254ca213ce3dc0d7fbd11ce737f35c4f8898535ab9cfed43",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:33.177142+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "a89ceb3cb1c13e6538948aeec42d0058ac93d9facf429b86b0559be23ab101e5",
+          "signature_fingerprint": "",
           "file": "packages/game-stats-news/build-1.zmod",
           "author": "official",
           "python_dependencies": {
             "cryptography": "==49.0.0",
-            "requests": ""
+            "requests": "==2.34.2"
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-game-stats-news-build-1/build-1.zmod"
         }
       ]
     },
@@ -376,20 +575,27 @@
       "icon": "\ud83c\udfae",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:27.853640+00:00",
-          "sha256": "fda1dc7930afca714d25ea817d2e11af7e9b2ef91087b2240c50d6a3f8cea443",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:34.725675+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "e1598ce3ed87658cd6482f8ade65ef6266c629b0b94d07fcffe9d150879f44b0",
+          "signature_fingerprint": "",
           "file": "packages/gaming-hub/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-gaming-hub-build-1/build-1.zmod"
         }
       ]
     },
@@ -401,20 +607,62 @@
       "icon": "\ud83d\udd0d",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:28.184778+00:00",
-          "sha256": "4420a79360a67ce55c1fb9788e283c4245bd670ce35ac4c0bbc9e34631837f38",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:35.904354+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "7f0e53cab7f864bb37797814322eca70bd1b200f467c6ed8111c886911a47e51",
+          "signature_fingerprint": "",
           "file": "packages/hash-tools/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-hash-tools-build-1/build-1.zmod"
+        }
+      ]
+    },
+    {
+      "id": "house-labels",
+      "name": "House Labels",
+      "category": "Productivity",
+      "desc": "A QR sticker for something in the house. A scan shows the room and drawer, and the list keeps every label.",
+      "icon": "\ud83c\udff7\ufe0f",
+      "publisher": "official",
+      "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
+      "latest_build": 1,
+      "min_app_version": "4.0.8",
+      "releases": [
+        {
+          "build": 1,
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:38.909876+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "3097156b6ab7998e382f9ed463edcc301356bc9711fed926a0eae3938f5672de",
+          "signature_fingerprint": "",
+          "file": "packages/house-labels/build-1.zmod",
+          "author": "official",
+          "python_dependencies": {
+            "Pillow": "==12.3.0",
+            "qrcode": "==8.2"
+          },
+          "bundled_python_dependencies": [],
+          "native_dependencies": {},
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-house-labels-build-1/build-1.zmod"
         }
       ]
     },
@@ -426,14 +674,20 @@
       "icon": "\ud83e\udde9",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:29.740355+00:00",
-          "sha256": "d0092184d199dd368ba9219d18f9b50df5153876f7786345c7cba97eb39ce545",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:41.627840+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "2548d02b826c5d0f3bb408a21e25f4f528899a120ec67920788c176b1078da81",
+          "signature_fingerprint": "",
           "file": "packages/icon-favicon-generator/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -441,7 +695,8 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-icon-favicon-generator-build-1/build-1.zmod"
         }
       ]
     },
@@ -453,14 +708,20 @@
       "icon": "\ud83d\uddbc\ufe0f",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:31.478983+00:00",
-          "sha256": "79c91c6df446427ca83e428d20736c2e6823f0874b9a9cf15aa2b31048f1f156",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:44.625955+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "f1d2fc9fcd14857c93ccb47289df1a59e6d76a6300aa3ab34e6f9342efc8636d",
+          "signature_fingerprint": "",
           "file": "packages/image-palette-extractor/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -468,7 +729,40 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-image-palette-extractor-build-1/build-1.zmod"
+        }
+      ]
+    },
+    {
+      "id": "macro-deck",
+      "name": "Macro Deck",
+      "category": "Productivity",
+      "desc": "A deck of pages. Each button plays a sequence you record on this PC.",
+      "icon": "\u2328\ufe0f",
+      "publisher": "official",
+      "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
+      "latest_build": 1,
+      "min_app_version": "4.0.8",
+      "releases": [
+        {
+          "build": 1,
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:46.249396+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "72e7318f6aa4fa4f53604f07e7b2cb7b8069e0447b8708e5d9e0d5d00bc13360",
+          "signature_fingerprint": "",
+          "file": "packages/macro-deck/build-1.zmod",
+          "author": "official",
+          "python_dependencies": {},
+          "bundled_python_dependencies": [],
+          "native_dependencies": {},
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-macro-deck-build-1/build-1.zmod"
         }
       ]
     },
@@ -480,24 +774,31 @@
       "icon": "\ud83d\udcd6",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:33.571571+00:00",
-          "sha256": "8a6097de9838e91cefa3a765d3acb7d401944be7c0e0fdabc17f6aa341a89b0c",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:49.224883+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "b051edc146e30ff54209b478bd26b88327d59cb46d94717ad33d3e3e91849b26",
+          "signature_fingerprint": "",
           "file": "packages/mangadex-reader/build-1.zmod",
           "author": "official",
           "python_dependencies": {
             "pywin32": "",
-            "requests": "",
+            "requests": "==2.34.2",
             "winrt-runtime": ""
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-mangadex-reader-build-1/build-1.zmod"
         }
       ]
     },
@@ -509,14 +810,20 @@
       "icon": "\u25b6",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:35.449072+00:00",
-          "sha256": "bdade8afe70828de47f3bf0949221350133b66e5e3c6edfdbafe4446c9cd1047",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:52.430677+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "ef62cf807a019578708ae21d833e3c9b0b785e5b5aeb34ec9e51093cc074e37d",
+          "signature_fingerprint": "",
           "file": "packages/media-downloader/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -524,7 +831,8 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-media-downloader-build-1/build-1.zmod"
         }
       ]
     },
@@ -536,24 +844,31 @@
       "icon": "\ud83c\udff7\ufe0f",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:07:39.651993+00:00",
-          "sha256": "85f2cee2671429fba0a0ec89391d98bc3ec464ac3787638737bc76ca22dd3d0f",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:33:55.170061+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "d23100895e18821732d9005c27d66e4204394b4c67141f91634576a1bdca8b39",
+          "signature_fingerprint": "",
           "file": "packages/media-metadata-editor/build-1.zmod",
           "author": "official",
           "python_dependencies": {
             "Pillow": "==12.3.0",
-            "mutagen": "==None",
+            "mutagen": "==1.48.1",
             "pywin32": ""
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-media-metadata-editor-build-1/build-1.zmod"
         }
       ]
     },
@@ -565,27 +880,34 @@
       "icon": "\ud83c\udfb5",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:17.629212+00:00",
-          "sha256": "086d2861a0bab64071405b2ed79c3f0767c5e88676acc3839dad6a6951ca0c86",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:34:02.934056+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "a5e58c3444bdab0138e09cdf380de290720f0b8b6d928bb15cc7a4e440536250",
+          "signature_fingerprint": "",
           "file": "packages/media-player/build-1.zmod",
           "author": "official",
           "python_dependencies": {
-            "mutagen": "==None",
+            "mutagen": "==1.48.1",
             "playwright": "==None",
-            "python-vlc": "",
-            "watchdog": ""
+            "python-vlc": "==3.0.21203",
+            "watchdog": "==7.1.0"
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {
             "vlc-win64": "3.0.21"
           },
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-media-player-build-1/build-1.zmod"
         }
       ]
     },
@@ -597,20 +919,27 @@
       "icon": "\ud83d\udcd6",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:31.655538+00:00",
-          "sha256": "4cda62ea781402b06a367ed638921ec1c70baf7f0a44c7ef2374b31ba4d2f82f",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:34:31.791548+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "6495ac36d4cf1c073d17020fb32ec95a300564c61bd80137413b5d83338aa650",
+          "signature_fingerprint": "",
           "file": "packages/module-development-guide/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-module-development-guide-build-1/build-1.zmod"
         }
       ]
     },
@@ -622,24 +951,31 @@
       "icon": "\ud83c\udf10",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:36.375262+00:00",
-          "sha256": "36bb737bf0333e17d89949b72646e60b7ab6b1f89a6093f77c934fa068792e91",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:34:37.308087+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "6810ae384e5cf227d98c5f5491ff4745b4b4a78eccbdef745ecd3a4ff7f0071e",
+          "signature_fingerprint": "",
           "file": "packages/network-auditor/build-1.zmod",
           "author": "official",
           "python_dependencies": {
             "python-nmap": "",
-            "requests": "",
+            "requests": "==2.34.2",
             "scapy": ""
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-network-auditor-build-1/build-1.zmod"
         }
       ]
     },
@@ -651,20 +987,27 @@
       "icon": "\ud83d\udcdd",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:36.824084+00:00",
-          "sha256": "bb5222566360680c8553dc1406e770dbb910eb08fa82d7065b04b5cfef9652f5",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:34:41.341647+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "4a81ca5933613c01d3d489e85e707671e396fb8d9dc4542e3020b9a9c68163b6",
+          "signature_fingerprint": "",
           "file": "packages/notes/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-notes-build-1/build-1.zmod"
         }
       ]
     },
@@ -676,14 +1019,20 @@
       "icon": "\ud83d\udd33",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:38.713082+00:00",
-          "sha256": "15a055194c284c8f6603fa9d637bf69db5b4b1afbdd1d63c2dac70124e2c7733",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:34:43.750538+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "59597a59ac2fb10e093e6a449e2ef47f2f6293b284e394871353a6aa799742de",
+          "signature_fingerprint": "",
           "file": "packages/qr-generator/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -692,7 +1041,8 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-qr-generator-build-1/build-1.zmod"
         }
       ]
     },
@@ -704,20 +1054,27 @@
       "icon": "\ud83d\udce4",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:39.266622+00:00",
-          "sha256": "34b98926eccb026ddd2c78531ffe8e68bc4e084c6f848cb25a085f2d156d09b8",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:34:45.326615+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "8d053c8ae8594a85ff8fc52c9eccd95d723645f4195aa109090c067fc3cb0a0d",
+          "signature_fingerprint": "",
           "file": "packages/quick-send/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-quick-send-build-1/build-1.zmod"
         }
       ]
     },
@@ -729,20 +1086,27 @@
       "icon": "\ud83d\udce1",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:39.673429+00:00",
-          "sha256": "121a857c4705335b533c84aa25a83e35850c7e2bd43196564a6be48d2203093d",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:34:46.493490+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "f5891be1243a5072e868a82d297be44e07ccb489e8a7d6315e5cf8af5d1cb48e",
+          "signature_fingerprint": "",
           "file": "packages/remote-hub/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-remote-hub-build-1/build-1.zmod"
         }
       ]
     },
@@ -754,14 +1118,20 @@
       "icon": "\ud83d\udcbe",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:46.154410+00:00",
-          "sha256": "5f7bd585e1b4d823b28e970343ddd36e892dd3165e37a5a7f06fa8eb130282dd",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:34:59.492300+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "2ff24fc9a3f83b12b2da996efd6fe8d2892aee15452dac60b64794a5ac9cf343",
+          "signature_fingerprint": "",
           "file": "packages/save-editor/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -771,7 +1141,8 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-save-editor-build-1/build-1.zmod"
         }
       ]
     },
@@ -783,20 +1154,27 @@
       "icon": "\ud83d\udd10",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:46.639842+00:00",
-          "sha256": "9378e852eac2ddb811ab41340d8777801f05537abf3b7f0306e51f450aa5997a",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:01.089090+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "1003554f245a6c948dfdca10e73f9c37d94326faf9e5f2653a2fa382d611658c",
+          "signature_fingerprint": "",
           "file": "packages/secure-vault/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-secure-vault-build-1/build-1.zmod"
         }
       ]
     },
@@ -808,20 +1186,27 @@
       "icon": "\ud83d\udee1",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:46.985004+00:00",
-          "sha256": "f6e2983f1722e5c4bbcb0c961056fa928922d3e56ff88efd59b641da55d917f8",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:02.311484+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "1ac108004d24b181972862aade45c18a85bad1f5ed39aa5f8e8a1be6e0da9e59",
+          "signature_fingerprint": "",
           "file": "packages/security-center/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-security-center-build-1/build-1.zmod"
         }
       ]
     },
@@ -833,24 +1218,31 @@
       "icon": "\ud83d\udd0a",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:49.208909+00:00",
-          "sha256": "db7ed763287cd5ec5b73e89359e60c4dc89fe24b327e4f8236800f0f3bf9eb97",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:08.010984+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "a31fb5165bd2762e37e15a35c1ca3300a615383ab629908571e6876a05f3cf5f",
+          "signature_fingerprint": "",
           "file": "packages/soundboard/build-1.zmod",
           "author": "official",
           "python_dependencies": {
-            "numpy": "==2.5.2",
+            "numpy": "==None",
             "sounddevice": "",
             "soundfile": ""
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-soundboard-build-1/build-1.zmod"
         }
       ]
     },
@@ -862,14 +1254,20 @@
       "icon": "\ud83d\udda5",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:51.838342+00:00",
-          "sha256": "7a01f65e102119886515957796be45c85c9eec6d4f0bc5ed73cb2926eeb3fc37",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:12.835300+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "3a0b3d1878c0a4d89b738a4bc1660f93cc6ed1af1dc33f1912a613cc0a0196b0",
+          "signature_fingerprint": "",
           "file": "packages/ssh-serial/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -878,7 +1276,8 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-ssh-serial-build-1/build-1.zmod"
         }
       ]
     },
@@ -890,14 +1289,20 @@
       "icon": "\ud83e\uddf9",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:53.534684+00:00",
-          "sha256": "76809533b1c8c74b5e368148131fdb3dcdb5431b33e833cf2b7b31dee9277b82",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:15.334246+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "14ea9ec77d4e6ced0159ecf5c0c5319873b54352d0a847edd315f752d65f4a4f",
+          "signature_fingerprint": "",
           "file": "packages/startup-optimizer/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -905,7 +1310,8 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-startup-optimizer-build-1/build-1.zmod"
         }
       ]
     },
@@ -917,14 +1323,20 @@
       "icon": "\ud83d\udcfa",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:08:57.523994+00:00",
-          "sha256": "6b6d65f17fa8f8185469a0cf53d56086cc67bf344255509b50c707c1082a3814",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:20.583554+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "0c785933ac3e0b891465c937fff8a31ecac3d3508d84e6e239f383d03ea41bd3",
+          "signature_fingerprint": "",
           "file": "packages/stream-service/build-1.zmod",
           "author": "official",
           "python_dependencies": {
@@ -935,7 +1347,8 @@
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-stream-service-build-1/build-1.zmod"
         }
       ]
     },
@@ -947,22 +1360,29 @@
       "icon": "\ud83d\udda5\ufe0f",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:09:00.961079+00:00",
-          "sha256": "ca2cff83331e3d7d27c1b6fe1130cba9da65e2b74d4542aef30caa810cbd6bdf",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:24.569055+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "a9b1825b8d399a5643db063b4a78caec4a9506d281ab5bbff6447f87adc4ec28",
+          "signature_fingerprint": "",
           "file": "packages/system-monitor/build-1.zmod",
           "author": "official",
           "python_dependencies": {
-            "psutil": ""
+            "psutil": "==7.2.2"
           },
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-system-monitor-build-1/build-1.zmod"
         }
       ]
     },
@@ -974,20 +1394,59 @@
       "icon": "\u23ea",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:09:01.306485+00:00",
-          "sha256": "10e0b9fa16f2b832d8e2e4f8f3833f0c316d59c33b62f9f802c0d19ac4c5792e",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:25.832405+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "b6afa03ddd34c6a6e0a43151bec2d4a96213087dcdde56aafb898b08ce7e5c6e",
+          "signature_fingerprint": "",
           "file": "packages/time-travel/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
           "bundled_python_dependencies": [],
           "native_dependencies": {},
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-time-travel-build-1/build-1.zmod"
+        }
+      ]
+    },
+    {
+      "id": "usb-imager",
+      "name": "USB Imager",
+      "category": "System",
+      "desc": "Pick an ISO from a cabinet, write it to a USB stick, verify the stick, and keep a record of the flash.",
+      "icon": "\ud83d\udcbe",
+      "publisher": "official",
+      "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
+      "latest_build": 1,
+      "min_app_version": "4.0.8",
+      "releases": [
+        {
+          "build": 1,
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:27.012330+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "1263cc2b246edeb14f96b9f8aac66f1bcfb5ed7d6f7b5ae1745d37863b1989f7",
+          "signature_fingerprint": "",
+          "file": "packages/usb-imager/build-1.zmod",
+          "author": "official",
+          "python_dependencies": {},
+          "bundled_python_dependencies": [],
+          "native_dependencies": {},
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-usb-imager-build-1/build-1.zmod"
         }
       ]
     },
@@ -999,14 +1458,20 @@
       "icon": "\ud83c\udf9e",
       "publisher": "official",
       "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
       "latest_build": 1,
       "min_app_version": "4.0.8",
       "releases": [
         {
           "build": 1,
-          "label": "Build 1 \u00b7 2026-10-25",
-          "published_at": "2026-10-25T04:09:12.508864+00:00",
-          "sha256": "58efc24dbe326bec3072dc7fff235cebf380ebc606cdd05d0cf7889807924296",
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:28.184277+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "1d54c454a6e0088af288cea5e1ee8301adc95766d468dc54f27986f7d7354c1a",
+          "signature_fingerprint": "",
           "file": "packages/video-to-gif-converter/build-1.zmod",
           "author": "official",
           "python_dependencies": {},
@@ -1014,7 +1479,75 @@
           "native_dependencies": {
             "ffmpeg-win64": "7.1-essentials"
           },
-          "bundled_native_assets": []
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-video-to-gif-converter-build-1/build-1.zmod"
+        }
+      ]
+    },
+    {
+      "id": "z-disk-space-analyzer",
+      "name": "Z Disk Space Analyzer",
+      "category": "Utilities",
+      "desc": "Analyze drive storage and password-protect moves to Recycle Bin / Trash",
+      "icon": "\ud83d\uddc2\ufe0f",
+      "publisher": "official",
+      "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
+      "latest_build": 1,
+      "min_app_version": "4.0.8",
+      "releases": [
+        {
+          "build": 1,
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:36.495092+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "ebbef53d252f0e3ac337bd429357df1dbfeec8c15d0e4c7d1b474abaaf767e85",
+          "signature_fingerprint": "",
+          "file": "packages/z-disk-space-analyzer/build-1.zmod",
+          "author": "official",
+          "python_dependencies": {},
+          "bundled_python_dependencies": [],
+          "native_dependencies": {},
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-z-disk-space-analyzer-build-1/build-1.zmod"
+        }
+      ]
+    },
+    {
+      "id": "z-energy-lever",
+      "name": "Z Energy Lever",
+      "category": "Utilities",
+      "desc": "Energy-saving lever, hardware explorer, profiles and process controls",
+      "icon": "\u26a1",
+      "publisher": "official",
+      "author": "official",
+      "publisher_id": "",
+      "publisher_display": "official",
+      "latest_build": 1,
+      "min_app_version": "4.0.8",
+      "releases": [
+        {
+          "build": 1,
+          "label": "Build 1 \u00b7 2026-11-15",
+          "published_at": "2026-11-15T19:35:39.143772+00:00",
+          "channel": "stable",
+          "release_notes": "",
+          "publisher_id": "",
+          "sha256": "a25af4810bedc4004d4d7002e2263dee99ca4a7e2db415ea95a22fa470a65643",
+          "signature_fingerprint": "",
+          "file": "packages/z-energy-lever/build-1.zmod",
+          "author": "official",
+          "python_dependencies": {
+            "Pillow": "==12.3.0",
+            "psutil": "==7.2.2"
+          },
+          "bundled_python_dependencies": [],
+          "native_dependencies": {},
+          "bundled_native_assets": [],
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/zmod-z-energy-lever-build-1/build-1.zmod"
         }
       ]
     }
