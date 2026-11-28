@@ -1,5 +1,246 @@
 {
   "format": "zmod-dotnet-index-1",
-  "modules": [],
-  "updated": "2026-11-28T10:47:51.3695705\u002B00:00"
+  "modules": [
+    {
+      "id": "ai-chat",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.0.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/ai-chat-v1.0.0/ai-chat-1.0.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/ai-chat-v1.0.0/ai-chat-1.0.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "45eaa37adbd299639af87cebac411c060728071df26bd639e96d43c6b3ce0f7d",
+          "size": 24559,
+          "published_at": "2026-11-28T10:53:14.1157001\u002B00:00"
+        }
+      ],
+      "name": "AI Chat",
+      "category": "AI",
+      "desc": "",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "emulator",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.0.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/emulator-v1.0.1/emulator-1.0.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/emulator-v1.0.1/emulator-1.0.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "9c4f3c80d5fdbf4dac69f3488a00aeb309262b88395f2db45d10fd2eb12d3e90",
+          "size": 18225,
+          "published_at": "2026-11-28T10:53:15.6814087\u002B00:00"
+        }
+      ],
+      "name": "Emulator",
+      "category": "Gaming",
+      "desc": "",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "game-server-manager",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.1.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/game-server-manager-v1.1.1/game-server-manager-1.1.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/game-server-manager-v1.1.1/game-server-manager-1.1.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "b25cc99114aa4929f9ec0ea2601ee7399f4efc836922301ca432ea9f618b200a",
+          "size": 34946,
+          "published_at": "2026-11-28T10:53:17.0906093\u002B00:00"
+        }
+      ],
+      "name": "Game Server Manager",
+      "category": "Gaming",
+      "desc": "Minecraft setup, Java profiles, console, properties and scheduled offline backups.",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "gaming-hub",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.3.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v1.3.1/gaming-hub-1.3.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v1.3.1/gaming-hub-1.3.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "dd25ad5d89dae580116f1cd6494a4e47b169138f0fe98c0d4b179cfaa07977af",
+          "size": 38576,
+          "published_at": "2026-11-28T10:53:18.5965461\u002B00:00"
+        }
+      ],
+      "name": "Gaming Hub",
+      "category": "Gaming",
+      "desc": "Embedded game library, cover grid, collections, launch profiles and save backups.",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "media-player",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.5.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v1.5.1/media-player-1.5.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v1.5.1/media-player-1.5.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "0ad6858410b8f1d3b8df8b14df36768328394c446cbdf96ce1d92aa6215c9600",
+          "size": 434287,
+          "published_at": "2026-11-28T10:53:20.4667082\u002B00:00"
+        }
+      ],
+      "name": "Media Player",
+      "category": "Media",
+      "desc": "Music and video library with home, album artwork browsing, artists, watched folders, sorting, saved queue and playback position, playlists and background playback. Includes a compact mini player and optional media keyboard shortcuts. Optional WASAPI audio engine with output selection, 10-band EQ and adaptive volume leveling, optional crossfade, local synchronized lyrics and sleep timer. Includes persistent thumbnail cache and recoverable library/session backups.",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "notes",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.2.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/notes-v1.2.1/notes-1.2.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/notes-v1.2.1/notes-1.2.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "c91314f5752fc0b6d562ce34ca7f8cc8523e9ca6ac395ca0ef05b71a69bec6a9",
+          "size": 14542,
+          "published_at": "2026-11-28T10:53:21.8309080\u002B00:00"
+        }
+      ],
+      "name": "Notes",
+      "category": "Productivity",
+      "desc": "Markdown workspace with folders, tags, pinned notes and searchable content.",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "quick-send",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.0.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/quick-send-v1.0.0/quick-send-1.0.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/quick-send-v1.0.0/quick-send-1.0.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "6af48d4fb55e24c1827be214eb6ed251b71e2d6aab71bf858e2d2d33f4c57d6f",
+          "size": 130460,
+          "published_at": "2026-11-28T10:53:23.5480766\u002B00:00"
+        }
+      ],
+      "name": "Quick Send",
+      "category": "Network",
+      "desc": "",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "remote-hub",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.0.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/remote-hub-v1.0.0/remote-hub-1.0.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/remote-hub-v1.0.0/remote-hub-1.0.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "9fca18d1f950bc022bcac2a64c52d54363c9aef7dfb7ca6720af76be64eb2bd6",
+          "size": 127038,
+          "published_at": "2026-11-28T10:53:25.2014542\u002B00:00"
+        }
+      ],
+      "name": "Remote Hub",
+      "category": "Network",
+      "desc": "",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "secure-vault",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.1.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/secure-vault-v1.1.0/secure-vault-1.1.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/secure-vault-v1.1.0/secure-vault-1.1.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "e7fd44ffaede09036b668429750f007c1671b6af974a2a0071fdc577828e9945",
+          "size": 21534,
+          "published_at": "2026-11-28T10:53:26.5190429\u002B00:00"
+        }
+      ],
+      "name": "Secure Vault",
+      "category": "Security",
+      "desc": "",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    },
+    {
+      "id": "system-monitor",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.0.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/system-monitor-v1.0.0/system-monitor-1.0.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/system-monitor-v1.0.0/system-monitor-1.0.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "4e0ed71a1de6b8c0fe7d094134756c8ac09636e09128f70944250b9c37d608b0",
+          "size": 24076,
+          "published_at": "2026-11-28T10:53:27.7841181\u002B00:00"
+        }
+      ],
+      "name": "System Monitor",
+      "category": "System",
+      "desc": "Live Windows CPU, RAM, storage, network and process monitoring with optional NVIDIA telemetry.",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
+    }
+  ],
+  "updated": "2026-11-28T10:53:27.7841218\u002B00:00"
 }
