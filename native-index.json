@@ -149,6 +149,18 @@
       "id": "media-player",
       "releases": [
         {
+          "build": 6,
+          "version": "2.8.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v2.8.1/media-player-2.8.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v2.8.1/media-player-2.8.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "ca631c1325cd80590e025053573fa0d272e3174ee3d64b208e640476a298bf39",
+          "size": 768533,
+          "published_at": "2026-12-02T11:06:27.7844667\u002B00:00"
+        },
+        {
           "build": 5,
           "version": "2.7.0",
           "channel": "stable",
@@ -215,7 +227,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 5
+      "latest_build": 6
     },
     {
       "id": "notes",
@@ -492,7 +504,31 @@
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
       "latest_build": 1
+    },
+    {
+      "id": "media-downloader",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.7.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-downloader-v1.7.0/media-downloader-1.7.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-downloader-v1.7.0/media-downloader-1.7.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "e65ef884cd7cf6d1d2e59c3c54de8a10920ed6eef311f942df7225cee18ec77d",
+          "size": 107527,
+          "published_at": "2026-12-02T11:06:24.6872621\u002B00:00"
+        }
+      ],
+      "name": "Media Downloader",
+      "category": "Media",
+      "desc": "Opt-in download scheduling, channel automation and Media Player integration. Universal yt-dlp downloader with parallel queues, dependency management, exact formats, subscriptions, local media library and blocklist.",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
     }
   ],
-  "updated": "2026-11-30T06:00:37.4767826\u002B00:00"
+  "updated": "2026-12-02T11:06:27.7844724\u002B00:00"
 }
