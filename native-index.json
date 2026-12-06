@@ -509,6 +509,18 @@
       "id": "media-downloader",
       "releases": [
         {
+          "build": 7,
+          "version": "3.0.6",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-downloader-v3.0.6/media-downloader-3.0.6.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-downloader-v3.0.6/media-downloader-3.0.6.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "3d940f4d5f03250195bcc9524e5e7a33172f4e5289e240758d7ac96739b97359",
+          "size": 230342,
+          "published_at": "2026-12-06T05:44:25.2269913\u002B00:00"
+        },
+        {
           "build": 6,
           "version": "3.0.5",
           "channel": "stable",
@@ -587,8 +599,8 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 6
+      "latest_build": 7
     }
   ],
-  "updated": "2026-12-05T19:17:23.7050066\u002B00:00"
+  "updated": "2026-12-06T05:44:25.2273992\u002B00:00"
 }
