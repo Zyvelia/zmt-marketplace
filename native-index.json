@@ -449,6 +449,18 @@
       "id": "secure-vault",
       "releases": [
         {
+          "build": 7,
+          "version": "1.6.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/secure-vault-v1.6.1/secure-vault-1.6.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/secure-vault-v1.6.1/secure-vault-1.6.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "cb01375515611940fda46be4e87e08481911dbe1e23c5711b04a0840e15a199e",
+          "size": 37533,
+          "published_at": "2026-12-07T14:36:09.5480628\u002B00:00"
+        },
+        {
           "build": 6,
           "version": "1.6.0",
           "channel": "stable",
@@ -527,7 +539,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 6
+      "latest_build": 7
     },
     {
       "id": "system-monitor",
@@ -890,5 +902,5 @@
       "latest_build": 10
     }
   ],
-  "updated": "2026-12-07T14:24:51.0811720\u002B00:00"
+  "updated": "2026-12-07T14:36:09.5485038\u002B00:00"
 }
