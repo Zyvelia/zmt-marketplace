@@ -557,6 +557,18 @@
       "id": "application-manager",
       "releases": [
         {
+          "build": 4,
+          "version": "2.1.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/application-manager-v2.1.0/application-manager-2.1.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/application-manager-v2.1.0/application-manager-2.1.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "4dff7d07be9b894660f6fa6b0002c03bb32804ffdf1583d0411d373ed4e84749",
+          "size": 106221,
+          "published_at": "2026-12-07T12:18:28.7887726\u002B00:00"
+        },
+        {
           "build": 3,
           "version": "2.0.0",
           "channel": "stable",
@@ -599,7 +611,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 3
+      "latest_build": 4
     },
     {
       "id": "image-studio",
@@ -842,5 +854,5 @@
       "latest_build": 10
     }
   ],
-  "updated": "2026-12-07T11:36:21.7717642\u002B00:00"
+  "updated": "2026-12-07T12:18:28.7891902\u002B00:00"
 }
