@@ -65,6 +65,18 @@
       "id": "gaming-hub",
       "releases": [
         {
+          "build": 5,
+          "version": "2.0.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v2.0.1/gaming-hub-2.0.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v2.0.1/gaming-hub-2.0.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "ff29033d288a7d6b35a1a5f4755e029ea17b6cb7b1080a826f2f58993a8b8123",
+          "size": 141563,
+          "published_at": "2026-12-08T22:22:25.7721106\u002B00:00"
+        },
+        {
           "build": 4,
           "version": "2.0.0",
           "channel": "stable",
@@ -119,11 +131,23 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 4
+      "latest_build": 5
     },
     {
       "id": "media-player",
       "releases": [
+        {
+          "build": 10,
+          "version": "3.5.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.5.1/media-player-3.5.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.5.1/media-player-3.5.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "ba05a5b7b1a443f1c7d6810aeb4a1fc576c1ed0bcc5dbb620c6a93aafd3e4022",
+          "size": 1158501,
+          "published_at": "2026-12-08T22:22:28.7800896\u002B00:00"
+        },
         {
           "build": 9,
           "version": "3.5.0",
@@ -239,7 +263,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 9
+      "latest_build": 10
     },
     {
       "id": "notes",
@@ -533,6 +557,18 @@
       "id": "system-monitor",
       "releases": [
         {
+          "build": 5,
+          "version": "2.0.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/system-monitor-v2.0.1/system-monitor-2.0.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/system-monitor-v2.0.1/system-monitor-2.0.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "36ea96f93a9306f7963c48f23236a84f076f706a68bd06dd5d8f836351d54a36",
+          "size": 46253,
+          "published_at": "2026-12-08T22:22:38.8743359\u002B00:00"
+        },
+        {
           "build": 4,
           "version": "2.0.0",
           "channel": "stable",
@@ -587,7 +623,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 4
+      "latest_build": 5
     },
     {
       "id": "application-manager",
@@ -677,6 +713,18 @@
       "id": "media-converter-studio",
       "releases": [
         {
+          "build": 4,
+          "version": "2.0.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-converter-studio-v2.0.1/media-converter-studio-2.0.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-converter-studio-v2.0.1/media-converter-studio-2.0.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "11473e9435a472dc495205aef3baf6dddee30322bc5c519289b8bb3df3a6fd27",
+          "size": 39437,
+          "published_at": "2026-12-08T22:22:23.8358606\u002B00:00"
+        },
+        {
           "build": 3,
           "version": "2.0.0",
           "channel": "stable",
@@ -719,8 +767,8 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 3
+      "latest_build": 4
     }
   ],
-  "updated": "2026-12-08T12:13:15.2903023\u002B00:00"
+  "updated": "2026-12-08T22:22:38.8743410\u002B00:00"
 }
