@@ -161,6 +161,18 @@
       "id": "gaming-hub",
       "releases": [
         {
+          "build": 4,
+          "version": "2.0.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v2.0.0/gaming-hub-2.0.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v2.0.0/gaming-hub-2.0.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "bf37a719cc8e0b8db0956256930eaabb48fffb5bfe51ddb88b2345e90a255126",
+          "size": 138710,
+          "published_at": "2026-12-08T12:12:32.1943020\u002B00:00"
+        },
+        {
           "build": 3,
           "version": "1.4.3",
           "channel": "stable",
@@ -197,17 +209,29 @@
           "published_at": "2026-11-28T10:53:18.5965461\u002B00:00"
         }
       ],
-      "name": "Gaming Hub",
+      "name": "Gaming Center",
       "category": "Gaming",
       "desc": "Embedded game library, cover grid, collections, launch profiles and save backups.",
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 3
+      "latest_build": 4
     },
     {
       "id": "media-player",
       "releases": [
+        {
+          "build": 9,
+          "version": "3.5.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.5.0/media-player-3.5.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.5.0/media-player-3.5.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "1234d7f20792d413fba5647e83f0ff4ee36519fd49ef8d9e46aa4537a892f14d",
+          "size": 1157025,
+          "published_at": "2026-12-08T12:12:36.2503697\u002B00:00"
+        },
         {
           "build": 8,
           "version": "2.8.4",
@@ -305,17 +329,29 @@
           "published_at": "2026-11-28T10:53:20.4667082\u002B00:00"
         }
       ],
-      "name": "Media Player",
+      "name": "Media Center",
       "category": "Media",
       "desc": "Music and video library with home, album artwork browsing, artists, watched folders, sorting, saved queue and playback position, playlists and background playback. Includes a compact mini player and optional media keyboard shortcuts. Optional WASAPI audio engine with output selection, 10-band EQ and adaptive volume leveling, optional crossfade, local synchronized lyrics and sleep timer. Includes persistent thumbnail cache and recoverable library/session backups.",
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 8
+      "latest_build": 9
     },
     {
       "id": "notes",
       "releases": [
+        {
+          "build": 5,
+          "version": "2.2.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/notes-v2.2.1/notes-2.2.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/notes-v2.2.1/notes-2.2.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "863eedadf410ba65385319978095b02468ed9104d0fb89f332f6d8cbdcb289a8",
+          "size": 72686,
+          "published_at": "2026-12-08T12:12:38.0907901\u002B00:00"
+        },
         {
           "build": 4,
           "version": "2.2.0",
@@ -371,7 +407,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 4
+      "latest_build": 5
     },
     {
       "id": "quick-send",
@@ -593,6 +629,18 @@
       "id": "system-monitor",
       "releases": [
         {
+          "build": 4,
+          "version": "2.0.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/system-monitor-v2.0.0/system-monitor-2.0.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/system-monitor-v2.0.0/system-monitor-2.0.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "9ab89883e923737da04969ab2dfab1e793e1dd19b17c4e09a3328678919c8dff",
+          "size": 45942,
+          "published_at": "2026-12-08T12:12:45.9370013\u002B00:00"
+        },
+        {
           "build": 3,
           "version": "1.2.0",
           "channel": "stable",
@@ -629,13 +677,13 @@
           "published_at": "2026-11-28T10:53:27.7841181\u002B00:00"
         }
       ],
-      "name": "System Monitor",
+      "name": "System Center",
       "category": "System",
       "desc": "Live Windows CPU, RAM, storage, network and process monitoring with optional NVIDIA telemetry.",
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 3
+      "latest_build": 4
     },
     {
       "id": "application-manager",
@@ -761,6 +809,18 @@
       "id": "media-converter-studio",
       "releases": [
         {
+          "build": 3,
+          "version": "2.0.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-converter-studio-v2.0.0/media-converter-studio-2.0.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-converter-studio-v2.0.0/media-converter-studio-2.0.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "d79149ca3eef994f92026572fee65c754dd0d9dcd064a043dfc009f125fd2792",
+          "size": 38379,
+          "published_at": "2026-12-08T12:12:29.9403070\u002B00:00"
+        },
+        {
           "build": 2,
           "version": "1.3.0",
           "channel": "stable",
@@ -785,13 +845,13 @@
           "published_at": "2026-11-29T02:54:05.2482007\u002B00:00"
         }
       ],
-      "name": "Media Converter Studio",
+      "name": "Conversion Studio",
       "category": "Media",
       "desc": "Video and audio conversion, GIFs, compression, trimming and batch presets.",
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 2
+      "latest_build": 3
     },
     {
       "id": "process-commander",
@@ -962,5 +1022,5 @@
       "latest_build": 10
     }
   ],
-  "updated": "2026-12-07T19:29:39.7175086\u002B00:00"
+  "updated": "2026-12-08T12:12:45.9370067\u002B00:00"
 }
