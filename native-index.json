@@ -425,6 +425,18 @@
       "id": "remote-hub",
       "releases": [
         {
+          "build": 4,
+          "version": "1.2.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/remote-hub-v1.2.1/remote-hub-1.2.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/remote-hub-v1.2.1/remote-hub-1.2.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "cbd0a8beaea6c38802110981322500066371c8f53e79bf84fe3de04d7426e5f1",
+          "size": 136704,
+          "published_at": "2026-12-11T12:52:53.8494420\u002B00:00"
+        },
+        {
           "build": 3,
           "version": "1.2.0",
           "channel": "stable",
@@ -467,7 +479,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 3
+      "latest_build": 4
     },
     {
       "id": "secure-vault",
@@ -818,5 +830,5 @@
       "latest_build": 4
     }
   ],
-  "updated": "2026-12-11T12:29:45.0050759\u002B00:00"
+  "updated": "2026-12-11T12:52:53.8498963\u002B00:00"
 }
