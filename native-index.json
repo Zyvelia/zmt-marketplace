@@ -137,6 +137,18 @@
       "id": "media-player",
       "releases": [
         {
+          "build": 13,
+          "version": "3.6.2",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.6.2/media-player-3.6.2.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.6.2/media-player-3.6.2.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "7b42d64665cee0152da03cb864189799892ba41e4a82f350019eb3c8f0adb212",
+          "size": 1176263,
+          "published_at": "2026-12-11T12:29:43.0003192\u002B00:00"
+        },
+        {
           "build": 12,
           "version": "3.6.1",
           "channel": "stable",
@@ -287,7 +299,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 12
+      "latest_build": 13
     },
     {
       "id": "notes",
@@ -413,6 +425,18 @@
       "id": "remote-hub",
       "releases": [
         {
+          "build": 3,
+          "version": "1.2.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/remote-hub-v1.2.0/remote-hub-1.2.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/remote-hub-v1.2.0/remote-hub-1.2.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "5d63fcc2f36f8b0e906ad73d2f14f6b4abb9f09f23299b9417ba91680c469ed7",
+          "size": 135090,
+          "published_at": "2026-12-11T12:29:45.0050716\u002B00:00"
+        },
+        {
           "build": 2,
           "version": "1.1.0",
           "channel": "stable",
@@ -443,7 +467,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 2
+      "latest_build": 3
     },
     {
       "id": "secure-vault",
@@ -794,5 +818,5 @@
       "latest_build": 4
     }
   ],
-  "updated": "2026-12-11T12:10:47.0627120\u002B00:00"
+  "updated": "2026-12-11T12:29:45.0050759\u002B00:00"
 }
