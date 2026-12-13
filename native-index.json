@@ -65,6 +65,18 @@
       "id": "gaming-hub",
       "releases": [
         {
+          "build": 6,
+          "version": "2.2.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v2.2.0/gaming-hub-2.2.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v2.2.0/gaming-hub-2.2.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "0a1d37aae718046773cd7a00c420ff9ccd07f5380c1873517513c88a726f83b2",
+          "size": 160479,
+          "published_at": "2026-12-13T18:28:31.0729322\u002B00:00"
+        },
+        {
           "build": 5,
           "version": "2.0.1",
           "channel": "stable",
@@ -131,11 +143,23 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 5
+      "latest_build": 6
     },
     {
       "id": "media-player",
       "releases": [
+        {
+          "build": 17,
+          "version": "3.7.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.7.0/media-player-3.7.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.7.0/media-player-3.7.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "90d8ca96023bec6bd028d024ad20ae47622ec45d5fcace7bb49f17f9e9ea21ed",
+          "size": 1186215,
+          "published_at": "2026-12-13T18:28:33.7492600\u002B00:00"
+        },
         {
           "build": 16,
           "version": "3.6.6",
@@ -335,11 +359,23 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 16
+      "latest_build": 17
     },
     {
       "id": "notes",
       "releases": [
+        {
+          "build": 6,
+          "version": "2.9.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/notes-v2.9.0/notes-2.9.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/notes-v2.9.0/notes-2.9.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "0dbe88b14f1716db24cdb2190746b0ae1d69d7635b0bef817c9bd2323ba3e579",
+          "size": 118435,
+          "published_at": "2026-12-13T18:28:35.3703446\u002B00:00"
+        },
         {
           "build": 5,
           "version": "2.2.1",
@@ -407,7 +443,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 5
+      "latest_build": 6
     },
     {
       "id": "quick-send",
@@ -532,6 +568,18 @@
     {
       "id": "secure-vault",
       "releases": [
+        {
+          "build": 11,
+          "version": "2.1.2",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/secure-vault-v2.1.2/secure-vault-2.1.2.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/secure-vault-v2.1.2/secure-vault-2.1.2.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "04c6860a54ab8c923b3dd79c419333da48fa1d3629a16c54c38599077f8268a1",
+          "size": 89187,
+          "published_at": "2026-12-13T18:28:40.2512719\u002B00:00"
+        },
         {
           "build": 10,
           "version": "2.1.1",
@@ -659,7 +707,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 10
+      "latest_build": 11
     },
     {
       "id": "system-monitor",
@@ -736,6 +784,18 @@
     {
       "id": "application-manager",
       "releases": [
+        {
+          "build": 7,
+          "version": "2.6.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/application-manager-v2.6.0/application-manager-2.6.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/application-manager-v2.6.0/application-manager-2.6.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "d62808f5c6f013063b0dd4ad7bb4c26d34a775be0539f354e2d39601fc5d3ba6",
+          "size": 141709,
+          "published_at": "2026-12-13T18:28:27.8575229\u002B00:00"
+        },
         {
           "build": 6,
           "version": "2.2.0",
@@ -815,7 +875,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 6
+      "latest_build": 7
     },
     {
       "id": "media-converter-studio",
@@ -878,5 +938,5 @@
       "latest_build": 4
     }
   ],
-  "updated": "2026-12-12T16:51:15.4862806\u002B00:00"
+  "updated": "2026-12-13T18:28:40.2512772\u002B00:00"
 }
