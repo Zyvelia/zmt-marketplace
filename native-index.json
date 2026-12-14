@@ -149,6 +149,18 @@
       "id": "media-player",
       "releases": [
         {
+          "build": 18,
+          "version": "3.8.2",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.8.2/media-player-3.8.2.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.8.2/media-player-3.8.2.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "652d841da2adf0db9739fe1129d6f81cb3eaa0ec2153fd7ab468f015ccd9ca62",
+          "size": 1186405,
+          "published_at": "2026-12-14T13:47:42.3084099\u002B00:00"
+        },
+        {
           "build": 17,
           "version": "3.7.0",
           "channel": "stable",
@@ -359,7 +371,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 17
+      "latest_build": 18
     },
     {
       "id": "notes",
@@ -569,6 +581,18 @@
       "id": "secure-vault",
       "releases": [
         {
+          "build": 12,
+          "version": "2.1.3",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/secure-vault-v2.1.3/secure-vault-2.1.3.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/secure-vault-v2.1.3/secure-vault-2.1.3.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "6ba6cb54e4f30bb953f27f3684b14dcd3fad5d722f6b09f2dccf7ffe4b143feb",
+          "size": 89566,
+          "published_at": "2026-12-14T13:47:49.2843574\u002B00:00"
+        },
+        {
           "build": 11,
           "version": "2.1.2",
           "channel": "stable",
@@ -707,11 +731,23 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 11
+      "latest_build": 12
     },
     {
       "id": "system-monitor",
       "releases": [
+        {
+          "build": 6,
+          "version": "2.4.1",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/system-monitor-v2.4.1/system-monitor-2.4.1.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/system-monitor-v2.4.1/system-monitor-2.4.1.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "a242ed82f6cbde6c8c5f2574899e6288d846ead11829c9bf7a0663c8b2b88564",
+          "size": 73545,
+          "published_at": "2026-12-14T13:47:50.8277878\u002B00:00"
+        },
         {
           "build": 5,
           "version": "2.0.1",
@@ -779,7 +815,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 5
+      "latest_build": 6
     },
     {
       "id": "application-manager",
@@ -938,5 +974,5 @@
       "latest_build": 4
     }
   ],
-  "updated": "2026-12-13T18:28:40.2512772\u002B00:00"
+  "updated": "2026-12-14T13:47:50.8277931\u002B00:00"
 }
