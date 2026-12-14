@@ -65,6 +65,18 @@
       "id": "gaming-hub",
       "releases": [
         {
+          "build": 8,
+          "version": "2.3.3",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v2.3.3/gaming-hub-2.3.3.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/gaming-hub-v2.3.3/gaming-hub-2.3.3.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "ef4221acfdfc16aabd7d846c6902d3c7987ea67ae5da75ae8eca73fe6e545bcf",
+          "size": 167913,
+          "published_at": "2026-12-14T16:35:24.9043535\u002B00:00"
+        },
+        {
           "build": 7,
           "version": "2.3.0",
           "channel": "stable",
@@ -155,7 +167,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 7
+      "latest_build": 8
     },
     {
       "id": "media-player",
@@ -998,5 +1010,5 @@
       "latest_build": 4
     }
   ],
-  "updated": "2026-12-14T15:45:18.4323495\u002B00:00"
+  "updated": "2026-12-14T16:35:24.9047157\u002B00:00"
 }
