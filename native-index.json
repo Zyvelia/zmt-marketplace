@@ -1020,7 +1020,31 @@
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
       "latest_build": 4
+    },
+    {
+      "id": "ssh-manager",
+      "releases": [
+        {
+          "build": 1,
+          "version": "1.6.0",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/ssh-manager-v1.6.0/ssh-manager-1.6.0.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/ssh-manager-v1.6.0/ssh-manager-1.6.0.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "dccfc86af303e42a9b3fd52e165133ba9df9bed164b16f2b4a64b5cbbd0d1416",
+          "size": 2945259,
+          "published_at": "2026-12-15T07:27:44.4819074\u002B00:00"
+        }
+      ],
+      "name": "Z SSH Manager",
+      "category": "Network",
+      "desc": "SSH connection manager with saved hosts, multi-tab interactive terminals, split views, session controls, jump hosts, Windows SSH agent authentication, SSH key generation, automatic reconnect for direct sessions, SFTP file management with transfer progress, bounded text previews, remote rename and permissions, encrypted per-user credential vault foundation, server diagnostics and port forwarding.",
+      "publisher": "zyvelia",
+      "publisher_id": "zyvelia",
+      "runtime": "dotnet-wpf",
+      "latest_build": 1
     }
   ],
-  "updated": "2026-12-14T18:18:07.1457124\u002B00:00"
+  "updated": "2026-12-15T07:27:44.4823855\u002B00:00"
 }
