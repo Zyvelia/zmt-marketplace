@@ -221,6 +221,18 @@
       "id": "media-player",
       "releases": [
         {
+          "build": 20,
+          "version": "3.8.5",
+          "channel": "stable",
+          "runtime": "dotnet-wpf",
+          "url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.8.5/media-player-3.8.5.zmod",
+          "signature_url": "https://github.com/Zyvelia/zmt-marketplace/releases/download/media-player-v3.8.5/media-player-3.8.5.zmod.sig.json",
+          "signature_format": "zmod-dotnet-detached-ecdsa-p256-sha256-v1",
+          "sha256": "4e5033440125108d0c25bed28752f5f7b604df0de052c2df1e2594c0844c3902",
+          "size": 1186233,
+          "published_at": "2026-12-21T22:26:44.9834238\u002B00:00"
+        },
+        {
           "build": 19,
           "version": "3.8.3",
           "channel": "stable",
@@ -455,7 +467,7 @@
       "publisher": "zyvelia",
       "publisher_id": "zyvelia",
       "runtime": "dotnet-wpf",
-      "latest_build": 19
+      "latest_build": 20
     },
     {
       "id": "notes",
@@ -1082,5 +1094,5 @@
       "latest_build": 1
     }
   ],
-  "updated": "2026-12-21T22:11:13.2469538\u002B00:00"
+  "updated": "2026-12-21T22:26:44.9838297\u002B00:00"
 }
